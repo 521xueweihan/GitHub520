@@ -36,56 +36,56 @@
 
 ```bash
 # GitHub520 Host Start
-140.82.112.26                 alive.github.com
+140.82.113.26                 alive.github.com
 20.205.243.168                api.github.com
-140.82.113.21                 api.individual.githubcopilot.com
-185.199.110.133               avatars.githubusercontent.com
-185.199.110.133               avatars0.githubusercontent.com
-185.199.110.133               avatars1.githubusercontent.com
-185.199.110.133               avatars2.githubusercontent.com
-185.199.110.133               avatars3.githubusercontent.com
-185.199.110.133               avatars4.githubusercontent.com
-185.199.110.133               avatars5.githubusercontent.com
-185.199.110.133               camo.githubusercontent.com
-140.82.113.21                 central.github.com
-185.199.110.133               cloud.githubusercontent.com
-20.6.7.16                     codeload.github.com
-140.82.113.22                 collector.github.com
-185.199.110.133               desktop.githubusercontent.com
-185.199.110.133               favicons.githubusercontent.com
-20.205.243.166                gist.github.com
-16.15.214.56                  github-cloud.s3.amazonaws.com
+140.82.114.21                 api.individual.githubcopilot.com
+185.199.111.133               avatars.githubusercontent.com
+185.199.111.133               avatars0.githubusercontent.com
+185.199.111.133               avatars1.githubusercontent.com
+185.199.111.133               avatars2.githubusercontent.com
+185.199.111.133               avatars3.githubusercontent.com
+185.199.111.133               avatars4.githubusercontent.com
+185.199.111.133               avatars5.githubusercontent.com
+185.199.111.133               camo.githubusercontent.com
+140.82.114.21                 central.github.com
+185.199.111.133               cloud.githubusercontent.com
+57.155.223.241                codeload.github.com
+140.82.112.21                 collector.github.com
+185.199.111.133               desktop.githubusercontent.com
+185.199.111.133               favicons.githubusercontent.com
+20.6.7.17                     gist.github.com
+16.15.161.80                  github-cloud.s3.amazonaws.com
 16.15.228.141                 github-com.s3.amazonaws.com
-52.217.204.74                 github-production-release-asset-2e65be.s3.amazonaws.com
-54.231.233.146                github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.207.208                 github-production-user-asset-6210df.s3.amazonaws.com
+52.217.230.186                github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.244.202                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.252.226                 github-production-user-asset-6210df.s3.amazonaws.com
 185.199.111.105               github.blog
-20.205.243.166                github.com
-140.82.112.17                 github.community
-185.199.110.215               github.githubassets.com
-140.248.129.194               github.global.ssl.fastly.net
-185.199.110.153               github.io
-185.199.110.133               github.map.fastly.net
-185.199.110.153               githubstatus.com
-140.82.113.26                 live.github.com
-185.199.110.133               media.githubusercontent.com
-185.199.110.133               objects.githubusercontent.com
+20.247.166.64                 github.com
+140.82.112.18                 github.community
+185.199.109.215               github.githubassets.com
+146.75.45.194                 github.global.ssl.fastly.net
+185.199.108.153               github.io
+185.199.111.133               github.map.fastly.net
+185.199.108.153               githubstatus.com
+140.82.114.25                 live.github.com
+185.199.111.133               media.githubusercontent.com
+185.199.111.133               objects.githubusercontent.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-185.199.110.133               raw.githubusercontent.com
-185.199.110.133               user-images.githubusercontent.com
+185.199.111.133               raw.githubusercontent.com
+185.199.111.133               user-images.githubusercontent.com
 150.171.110.105               vscode.dev
-140.82.112.22                 education.github.com
-185.199.110.133               private-user-images.githubusercontent.com
+140.82.112.21                 education.github.com
+185.199.111.133               private-user-images.githubusercontent.com
 
 
-# Update time: 2026-12-04T02:13:41+08:00
+# Update time: 2026-12-04T04:12:04+08:00
 # Update url: https://raw.hellogithub.com/hosts
 # Star me: https://github.com/521xueweihan/GitHub520
 # GitHub520 Host End
 
 ```
 
-该内容会自动定时更新， 数据更新时间：2026-12-04T02:13:41+08:00
+该内容会自动定时更新， 数据更新时间：2026-12-04T04:12:04+08:00
 
 #### 2.1.2 修改 hosts 文件
 
